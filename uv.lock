@@ -3284,7 +3284,7 @@ wheels = [
 ]
 
 [[package]]
-name = "project-python"
+name = "projix"
 version = "0.1.2"
 source = { editable = "." }
 dependencies = [

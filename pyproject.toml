@@ -3,7 +3,7 @@ requires = ["setuptools>=77", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "project-python"
+name = "projix"
 version = "0.1.2"
 description = "Generate evidence-backed project analysis and documentation"
 readme = "README.md"
