@@ -13,7 +13,7 @@
 
 version: '1.0'
 project:
-  name: projix
+  name: projan
   type:
   - python
   description: Generate evidence-backed project analysis and documentation
@@ -237,7 +237,7 @@ strategies:
   python:
     test: pytest tests/ -v
     build: python -m build
-    publish: twine upload --skip-existing dist/projix-{version}*
+    publish: twine upload --skip-existing dist/projan-{version}*
     publish_enabled: true
     dependencies:
       file: requirements.txt
