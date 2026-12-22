@@ -26,7 +26,7 @@ project = "project_analysis:main"
 Repository = "https://github.com/semcod/projan"
 
 [tool.setuptools]
-py-modules = ["project_analysis", "analysis_compat", "graph_compat", "tsx_compat"]
+py-modules = ["project_analysis", "analysis_compat", "graph_compat", "tsx_compat", "projan_api", "projan_incremental"]
 [tool.costs]
 # AI Cost tracking configuration
 badge = true
