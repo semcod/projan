@@ -21,12 +21,13 @@ dependencies = [
 
 [project.scripts]
 project = "project_analysis:main"
+projan-export = "projan_export:main"
 
 [project.urls]
 Repository = "https://github.com/semcod/projan"
 
 [tool.setuptools]
-py-modules = ["project_analysis", "analysis_compat", "graph_compat", "tsx_compat", "projan_api", "projan_incremental"]
+py-modules = ["project_analysis", "analysis_compat", "graph_compat", "tsx_compat", "projan_api", "projan_incremental", "projan_export"]
 [tool.costs]
 # AI Cost tracking configuration
 badge = true

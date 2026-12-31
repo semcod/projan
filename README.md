@@ -28,6 +28,18 @@ publish or commit changes. Use `project --scope-only` to write only a source
 selection preview, `project --no-quality` to omit quality scans, or
 `project --full` to include the compressed raw analysis.
 
+To hand a project report to another tool, such as CoTutorial, write it to a new
+file outside the project:
+
+```bash
+projan-export --root /path/to/project --output /path/to/report.json
+```
+
+The JSON report lists the Python files, functions, content digests and tool
+versions. Two reads of the same state are byte-identical. The report holds no
+timestamp or host path. The command runs no analyzed code, changes nothing in
+the project and refuses to replace an existing file.
+
 Exit status is 0 for a completed run, 1 for a failure, 2 for source errors and
 75 if another analysis owns the workspace lock. Reports record actual package
 versions, selected files, compatibility adjustments and stage outcomes.
