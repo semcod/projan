@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- `projan-export`: write a repeatable JSON project report without host paths to a new file.
+
 ## [0.1.3] - 2026-11-18
 
 ### Docs
